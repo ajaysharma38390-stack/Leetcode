@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0012-integer-to-roman) |
+| [0048-rotate-image](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0189-rotate-array) |
 | [0507-perfect-number](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0507-perfect-number) |
 ## String
@@ -22,6 +23,7 @@
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0031-next-permutation) |
+| [0048-rotate-image](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0075-sort-colors) |
@@ -77,5 +79,6 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->

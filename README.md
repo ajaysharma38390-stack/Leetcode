@@ -8,6 +8,7 @@
 | [0073-set-matrix-zeroes](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0169-majority-element) |
+| [0560-subarray-sum-equals-k](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 ## Math
 |  |
 | ------- |
@@ -32,6 +33,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0189-rotate-array) |
+| [0560-subarray-sum-equals-k](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
 |  |
@@ -86,4 +88,8 @@
 | [0048-rotate-image](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0073-set-matrix-zeroes) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->

@@ -15,6 +15,7 @@
 | [0012-integer-to-roman](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0258-add-digits) |
 | [0507-perfect-number](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0507-perfect-number) |
 ## String
 |  |
@@ -79,6 +80,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0258-add-digits) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Union-Find
 |  |
@@ -94,4 +96,8 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/ajaysharma38390-stack/Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
